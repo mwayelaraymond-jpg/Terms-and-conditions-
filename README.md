@@ -1,1 +1,8 @@
-# Terms-and-conditions-
+MWAYELA WORLD WIDE
+
+MWAYELA WORLD WIDE — Vifaa vya kisasa duniani kote.
+
+WhatsApp / SMS: +255 763 200 800
+
+TUWASILIANE KABLA HUJALIPA
+
